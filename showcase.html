@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youth Showcase — Telangana Rising 2047 Youth Vision</title>
+    <meta name="description" content="Curated exhibition of student prototypes, field studies, and civic essays advancing Telangana Rising 2047, credited equally to CMR School, Kundapally and Powered by Oroindia.com." />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="showcase">
+    <a class="skip-link" href="#main-content">Skip to showcase gallery</a>
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">Telangana Rising 2047</a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Overview</a>
+          <a href="pillars.html" class="nav-link">Pillars</a>
+          <a href="showcase.html" class="nav-link" aria-current="page">Showcase</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+        <div class="header-actions">
+          <a href="about.html#contribute" class="header-cta">Submit Idea</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="index.html">Overview</a>
+        <a href="pillars.html">Pillars</a>
+        <a href="showcase.html" aria-current="page">Showcase</a>
+        <a href="about.html">About</a>
+        <a href="about.html#contribute" class="drawer-cta">Submit Idea</a>
+      </nav>
+    </div>
+
+    <main id="main-content">
+      <section class="page-masthead">
+        <div class="container">
+          <div class="meta-line">
+            <span>Curated Exhibition</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="tabular">08 Field Dispatches</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Select any plate to read its dossier</span>
+          </div>
+          <h1 class="page-masthead-title">Youth Projects &amp; Field Showcase</h1>
+          <p class="page-masthead-lead">
+            Practical studies, hardware prototypes, and archival projects demonstrating how young teams across Kundapally and Telangana translate 2047 policy pillars into measurable campus and neighborhood work.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-tight">
+        <div class="container">
+          <div class="filter-toolbar" aria-label="Filter showcase initiatives">
+            <div class="filter-group" role="group" aria-label="Filter by theme">
+              <button type="button" class="filter-btn is-active" data-filter="all">All Dispatches (8)</button>
+              <button type="button" class="filter-btn" data-filter="water">Water &amp; Climate</button>
+              <button type="button" class="filter-btn" data-filter="tech">Technology</button>
+              <button type="button" class="filter-btn" data-filter="agro">Agro &amp; Health</button>
+              <button type="button" class="filter-btn" data-filter="heritage">Civic Heritage</button>
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="Switch layout view">
+              <button type="button" class="view-btn is-active" data-view="grid" aria-pressed="true">Gallery Grid</button>
+              <button type="button" class="view-btn" data-view="list" aria-pressed="false">Index List</button>
+            </div>
+          </div>
+
+          <div class="showcase-grid" id="showcase-grid">
+            <button type="button" class="showcase-card reveal" data-category="water" data-item-id="tank-mapper">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/pillar-water.jpg" alt="Restored stone irrigation tank and solar panels across green Deccan hills" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Minor Tank Atlas</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-01</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Water &amp; Climate</span>
+                </div>
+                <h3>Kundapally Minor Tank Atlas</h3>
+                <p>Seasonal shoreline surveys documenting stormwater inflow channels and native reed buffers around local retention ponds.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="tech" data-item-id="edge-robotics">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/pillar-deeptech.jpg" alt="Students collaborating around robotics hardware inside a sunlit stone studio" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Robotics Studio</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-02</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Technology</span>
+                </div>
+                <h3>Low-Cost Civic Sensor Rover</h3>
+                <p>Modular student-built chassis measuring ambient heat, particulate dust, and drain blockage indices near school bus routes.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="agro" data-item-id="soil-drip">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/pillar-agro.jpg" alt="Young researcher inspecting terraced green crops with solar water sensors in Telangana" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Deccan Soil Log</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-03</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Agro &amp; Health</span>
+                </div>
+                <h3>Solar Moisture Log for Smallholders</h3>
+                <p>Field notebook pairing simple capacitance probes with Telugu SMS advisories to reduce over-irrigation in millet plots.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="heritage" data-item-id="kakatiya-stone">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/pillar-heritage.jpg" alt="Carved Kakatiya sandstone pillars and arches in morning sunlight" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Stone Craft Monograph</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-04</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Civic Heritage</span>
+                </div>
+                <h3>Kakatiya Geometry Field Monograph</h3>
+                <p>Photographic elevation studies translating historic temple symmetry and ventilation techniques into passive-cooling school architecture.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="heritage" data-item-id="policy-studio">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/campus-seminar.jpg" alt="Students and educators examining regional maps and charts around a wooden library table" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Briefing Seminar</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-05</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Civic Heritage</span>
+                </div>
+                <h3>District Youth Policy Roundtable</h3>
+                <p>Inter-school map-reading sessions compiling student infrastructure priorities across Kundapally and neighboring mandals.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="water" data-item-id="urban-shade">
+              <div class="figure-frame aspect-16-9">
+                <img src="assets/images/hero-telangana.jpg" alt="Students crossing a sunlit modern stone courtyard beside calm lake water" referrerpolicy="no-referrer" />
+                <div class="figure-fallback" aria-hidden="true"><span>Lakefront Commons</span></div>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-06</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Water &amp; Climate</span>
+                </div>
+                <h3>Walkable Lakefront Shade Corridors</h3>
+                <p>Microclimate study comparing surface temperatures under granite plazas, permeable paving, and native neem-and-banyan avenues.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="tech" data-item-id="trilingual-lab">
+              <div class="archival-plate">
+                <span class="plate-code">ARCHIVE PLATE · EX-07</span>
+                <span class="plate-title">Open Trilingual Science Readers</span>
+                <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="16" y="18" width="42" height="84" />
+                  <rect x="62" y="18" width="42" height="84" />
+                  <line x1="26" y1="36" x2="48" y2="36" />
+                  <line x1="26" y1="50" x2="48" y2="50" />
+                  <line x1="26" y1="64" x2="44" y2="64" />
+                  <line x1="72" y1="36" x2="94" y2="36" />
+                  <line x1="72" y1="50" x2="94" y2="50" />
+                  <line x1="72" y1="64" x2="90" y2="64" />
+                </svg>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-07</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Technology</span>
+                </div>
+                <h3>Open Trilingual Science Readers</h3>
+                <p>Offline-friendly HTML lab manuals translated across Telugu, English, and Urdu for rural classroom computers.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+
+            <button type="button" class="showcase-card reveal" data-category="agro" data-item-id="nutrition-ledger">
+              <div class="archival-plate is-ochre">
+                <span class="plate-code">ARCHIVE PLATE · EX-08</span>
+                <span class="plate-title">Adolescent Millet &amp; Health Ledger</span>
+                <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="60" cy="60" r="42" />
+                  <path d="M60 18 L60 102" />
+                  <path d="M36 42 Q60 60 84 42" />
+                  <path d="M32 68 Q60 82 88 68" />
+                </svg>
+              </div>
+              <div class="showcase-card-body">
+                <div class="meta-line">
+                  <span class="mono-index">EX-08</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Agro &amp; Health</span>
+                </div>
+                <h3>School Millet &amp; Water Safety Index</h3>
+                <p>Monthly peer-reviewed kitchen garden logs connecting regional foxtail and jowar harvests with clean drinking-water testing.</p>
+                <span class="card-action-row">Read Brief →</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted section-tight">
+        <div class="container">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem;">
+            <div style="max-width: 58ch;">
+              <p class="kicker">Open Call for Editions</p>
+              <h2 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2rem); margin-top: 0.35rem;">Have a school or mandal initiative to document?</h2>
+              <p style="color: var(--ink-secondary); margin-top: 0.5rem;">
+                Draft a concise briefing note in the Youth Dialogue ledger to propose new field dispatches for future print and static web editions.
+              </p>
+            </div>
+            <a href="about.html#contribute" class="btn-primary">Open Submission Desk</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox-backdrop" id="showcase-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+      <div class="lightbox-panel">
+        <div class="lightbox-topbar">
+          <div class="meta-line">
+            <span id="lightbox-code" class="mono-index">EX-01</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span id="lightbox-theme">Water &amp; Climate</span>
+          </div>
+          <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close briefing dialog">×</button>
+        </div>
+        <div class="lightbox-content">
+          <h2 id="lightbox-title" class="font-editorial" style="font-size: clamp(1.5rem, 2.5vw, 2.1rem);">Kundapally Minor Tank Atlas</h2>
+          <div class="lightbox-media" id="lightbox-media-wrap">
+            <img id="lightbox-image" src="assets/images/pillar-water.jpg" alt="" referrerpolicy="no-referrer" />
+          </div>
+          <p id="lightbox-summary" style="font-size: 1rem; line-height: 1.72; color: var(--ink-secondary);"></p>
+          <dl class="dossier-dl">
+            <div>
+              <dt>District Context</dt>
+              <dd id="lightbox-district"></dd>
+            </div>
+            <div>
+              <dt>Linked Vision Pillar</dt>
+              <dd id="lightbox-pillar"></dd>
+            </div>
+            <div>
+              <dt>Contributors</dt>
+              <dd id="lightbox-team"></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="lightbox-footer">
+          <button type="button" class="btn-secondary" id="lightbox-prev">← Previous</button>
+          <a id="lightbox-pillar-link" href="pillars.html" class="btn-ghost">Open Pillar →</a>
+          <button type="button" class="btn-secondary" id="lightbox-next">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <div class="footer-brand">Telangana Rising 2047</div>
+            <p class="footer-desc">
+              A youth-authored state-briefing editorial mapping ecological stewardship, equitable learning, resilient agriculture, public health, deep-tech engineering, and living heritage through India's centenary year.
+            </p>
+          </div>
+          <div class="footer-nav-grid">
+            <div class="footer-col">
+              <h3>Briefing Pages</h3>
+              <ul>
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="pillars.html">Six Strategic Pillars</a></li>
+                <li><a href="showcase.html">Youth Showcase</a></li>
+                <li><a href="about.html">About &amp; Charter</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h3>Pillar Dossiers</h3>
+              <ul>
+                <li><a href="pillars.html#water-green">01. Water &amp; Green</a></li>
+                <li><a href="pillars.html#ai-economy">02. AI &amp; Economy</a></li>
+                <li><a href="pillars.html#equitable-learning">03. Learning</a></li>
+                <li><a href="pillars.html#living-heritage">06. Living Heritage</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-credits" aria-label="Equal project attribution">
+          <div class="footer-credit-cell">CMR School, Kundapally</div>
+          <div class="footer-credit-cell"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></div>
+        </div>
+
+        <div class="footer-bottom">
+          <span class="tabular">© 2026 Telangana Rising 2047 Youth Vision</span>
+          <span>Co-presented with equal credit by CMR School, Kundapally &amp; Powered by Oroindia.com</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
